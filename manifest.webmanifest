@@ -1,0 +1,17 @@
+{
+  "name": "Finanz-Dashboard",
+  "short_name": "Finanzen",
+  "description": "Deine Ausgaben nach Monat, Woche und Kategorie – lokal auf deinem Gerät.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3f6f3",
+  "theme_color": "#4a7a5f",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
